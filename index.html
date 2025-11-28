@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Home Page Clone</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: white;
+            display: flex;
+            height: 100vh;
+        }
+        .sidebar {
+            width: 240px;
+            background-color: #000;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .sidebar .logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #1db954;
+        }
+        .sidebar nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        .sidebar nav ul li {
+            margin-bottom: 15px;
+        }
+        .sidebar nav ul li a {
+            color: #b3b3b3;
+            text-decoration: none;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+        }
+        .sidebar nav ul li a:hover {
+            color: white;
+        }
+        .sidebar nav ul li a::before {
+            content: '🏠'; /* Icons: replace with actual icons if needed */
+            margin-right: 10px;
+        }
+        .sidebar nav ul li:nth-child(2) a::before { content: '🔍'; }
+        .sidebar nav ul li:nth-child(3) a::before { content: '📚'; }
+        .main {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            font-size: 32px;
+            margin: 0;
+        }
+        .user {
+            background-color: #333;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: #181818;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+        .card:hover {
+            background-color: #282828;
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .card h3 {
+            font-size: 16px;
+            margin: 0 0 5px 0;
+        }
+        .card p {
+            font-size: 14px;
+            color: #b3b3b3;
+            margin: 0;
+        }
+        .recently-played {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+        }
+        .recently-played .card {
+            min-width: 180px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">Spotify</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Search</a></li>
+                <li><a href="#">Your Library</a></li>
+                <li><a href="#">Create Playlist</a></li>
+                <li><a href="#">Liked Songs</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="main">
+        <div class="header">
+            <h1>Good afternoon</h1>
+            <div class="user">👤 User</div>
+        </div>
+        
+        <div class="section">
+            <h2>Made for You</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/1db954/fff?text=Playlist+1" alt="Playlist">
+                    <h3>Discover Weekly</h3>
+                    <p>Your weekly mixtape of fresh music.</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/1db954/fff?text=Playlist+2" alt="Playlist">
+                    <h3>Release Radar</h3>
+                    <p>Catch all the latest music from artists you follow.</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/1db954/fff?text=Playlist+3" alt="Playlist">
+                    <h3>Daily Mix 1</h3>
+                    <p>Made for you. Updated daily.</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/1db954/fff?text=Playlist+4" alt="Playlist">
+                    <h3>Daily Mix 2</h3>
+                    <p>Made for you. Updated daily.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Recently Played</h2>
+            <div class="recently-played">
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/333/fff?text=Album+1" alt="Album">
+                    <h3>Album Title 1</h3>
+                    <p>Artist Name</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/333/fff?text=Album+2" alt="Album">
+                    <h3>Album Title 2</h3>
+                    <p>Artist Name</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/333/fff?text=Album+3" alt="Album">
+                    <h3>Album Title 3</h3>
+                    <p>Artist Name</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/333/fff?text=Album+4" alt="Album">
+                    <h3>Album Title 4</h3>
+                    <p>Artist Name</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Jump Back In</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/555/fff?text=Podcast+1" alt="Podcast">
+                    <h3>Podcast Title 1</h3>
+                    <p>Host Name</p>
+                </div>
+                <div class="card">
+                    <img src="https://via.placeholder.com/180x150/555/fff?text=Podcast+2" alt="Podcast">
+                    <h3>Podcast Title 2</h3>
+                    <p>Host Name</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simple JS for interactivity (e.g., hover effects or future expansions)
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('click', () => {
+                alert('Playing: ' + card.querySelector('h3').textContent);
+            });
+        });
+    </script>
+</body>
+</html>
